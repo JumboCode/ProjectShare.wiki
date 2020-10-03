@@ -44,4 +44,4 @@ even import Sublime-style key bindings!)
 
 I've tested out the settings on the above IDEs so (in theory) that should be enough to get
 all of the required linters installed. If you use another IDE, please figure out yourself how
-to lint Javascript with ESLint and Python with Pylint.
+to lint Javascript with ESLint and Python with flake8.
