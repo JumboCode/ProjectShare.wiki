@@ -20,7 +20,7 @@ Tasks will be assigned through Github Issues. Issues can either be open (to-do) 
 ## How to Make a Commit
 
 - Make sure you are not on the master branch using `git branch`. This should show you which branch you're on. In general, we never push to the master branch.
-- First, add a file using: `git add filename.file`. We do this because sometimes we have made changes to many files, and we want to group together a subset of these files that were changed for the same purpose.
+- First, add a file using: `git add <filename.file>`. We do this because sometimes we have made changes to many files, and we want to group together a subset of these files that were changed for the same purpose.
   - Note: Sometimes I find that doing this from the command line makes it easy for me to make commit errors. You can download [Github Desktop](https://desktop.github.com/) to visually confirm your edits. I do this a lot recently!
 - Then, "commit" the files using: `git commit -m "<message>"`. Replace the message string with a clear and concise description of what you changed. Don't fool around with these messages - it's important that we have the ability to go back and find out where a specific change was made. (Sometimes people will make changes that are mistakes! Git makes it really easy to undo them, if we use Git right).
 - Finally, "push" those files with `git push`. Up until now, all of your changes were made locally (on your own computer, and nowhere else). Pushing the files will for the first time make the changes available to everyone else.
