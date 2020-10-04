@@ -9,15 +9,16 @@ even import Sublime-style key bindings!)
 - VSCode (https://code.visualstudio.com/)
   - I've pushed my own vs code settings in the repo, so things should be fairly automatic.
   - Frontend
-    - install ESLint extension. This should automatically detect the `.eslintrc.json` file I
-    set up.
+    - install ESLint extension. You can do this by opening the project folder in VSCode, then
+look to the left sidebar, click on the bottom-most symbol (looks like four squares) then search for the extension. 
     - Restart VSCode. 
     - See if the linter is working by adding some extraneous indentation in App.js and check that
   the linter complains about it.
   - Backend
     - Install the Python extension.
-    - In the command palette (Shift Command P), search "Python: Select Interpreter" and choose
-    our virtual environment "share".
+    - In the command line, cd into the backend folder then run `pipenv run which python`. Copy the output path.
+    - In the command palette (Shift Command P), search "Python: Select Interpreter" and paste in the path from
+earlier. 
 
 - Sublime:
   - install Package Control: https://packagecontrol.io/installation
