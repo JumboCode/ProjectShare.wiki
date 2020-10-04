@@ -6,7 +6,7 @@ If you are agnostic about code editors, please use VSCode since they have the ea
 for linters. (I used to use Sublime and switched over to VSCode - it's very easy and you can
 even import Sublime-style key bindings!)
 
-- VSCode:
+- VSCode (https://code.visualstudio.com/)
   - I've pushed my own vs code settings in the repo, so things should be fairly automatic.
   - Frontend
     - install ESLint extension. This should automatically detect the `.eslintrc.json` file I
