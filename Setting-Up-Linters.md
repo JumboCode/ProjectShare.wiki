@@ -45,3 +45,12 @@ even import Sublime-style key bindings!)
 I've tested out the settings on the above IDEs so (in theory) that should be enough to get
 all of the required linters installed. If you use another IDE, please figure out yourself how
 to lint Javascript with ESLint and Python with flake8.
+
+### Examples
+
+This is what it should look like: 
+
+![VS Code](.github/wiki_images/vscode_linter_jsx.png)
+![Sublime](.github/wiki_images/sublime_linter_jsx.png)
+![Atom](.github/wiki_images/atom_linter_jsx.png)
+
