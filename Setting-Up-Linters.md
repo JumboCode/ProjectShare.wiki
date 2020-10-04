@@ -49,6 +49,7 @@ to lint Javascript with ESLint and Python with flake8.
 ### Examples
 
 This is what it should look like: 
+
 [[https://github.com/JumboCode/ProjectShare/blob/master/.github/wiki_images/vscode_linter_jsx.png|width=500px|alt="VS Code"]]
 [[https://github.com/JumboCode/ProjectShare/blob/master/.github/wiki_images/sublime_linter_jsx.png|width=500px|alt="Sublime"]]
 [[https://github.com/JumboCode/ProjectShare/blob/master/.github/wiki_images/atom_linter_jsx.png|width=500px|alt="Atom"]]
