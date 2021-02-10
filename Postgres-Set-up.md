@@ -40,3 +40,6 @@ export CPPFLAGS="-I/usr/local/opt/openssl/include"
 
 Reference: https://stackoverflow.com/questions/26288042/error-installing-psycopg2-library-not-found-for-lssl
 
+### You have a problem installing/setting up Postgres itself (Mac)
+
+Try the installation using the Postgres app: https://postgresapp.com/. I tested it myself and the setup seemed pretty smooth. 
