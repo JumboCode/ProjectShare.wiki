@@ -22,7 +22,7 @@ https://www.postgresqltutorial.com/install-postgresql/
 
 ### Troubleshooting
 
-#### You get an error about "could not connect to database template1: could not connect to server"
+#### You get an error about "could not connect to database template1" (Mac)
 
 You might need to manually start the Postgres server. Try: `pg_ctl -D /usr/local/var/postgres start && brew services start postgresql`
 
@@ -40,6 +40,8 @@ export CPPFLAGS="-I/usr/local/opt/openssl/include"
 
 Reference: https://stackoverflow.com/questions/26288042/error-installing-psycopg2-library-not-found-for-lssl
 
-### You have a problem installing/setting up Postgres itself (Mac)
+#### You have a problem installing/setting up Postgres itself (Mac)
 
 Try the installation using the Postgres app: https://postgresapp.com/. I tested it myself and the setup seemed pretty smooth. 
+
+
