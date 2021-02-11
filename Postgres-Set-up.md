@@ -18,7 +18,8 @@ https://www.postgresqltutorial.com/install-postgresql/
 3. make a database `createdb projshare_backend -U projshare_test_user`.
 4. Install new dependencies using `pipenv install`.
 5. Migrate the django project, now that we've set up a new database. Run `pipenv run python3 manage.py migrate`. Make sure you are in the backend folder.
-6. Load the test data: `pipenv run python3 manage.py loaddata test_data.json`
+6. Make sure you've set up your environment variables (https://github.com/JumboCode/ProjectShare/wiki/Adding-Environment-Variables).
+7. Load the test data: `pipenv run python3 manage.py loaddata test_data.json`
 
 ### Troubleshooting
 
