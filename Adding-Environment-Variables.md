@@ -8,7 +8,7 @@ Sometimes there are pieces of information that differ based on each developer’
 2. Put it in the `backend` folder.
 3. Rename the file to `.env`. It must be this name _exactly_. Note that the filename starts with a period. Note also that the filename doesn't have an extension like `.txt`. You might get a warning about how these file names are reserved for "system files." If you have a hard time renaming the file, try doing it in your IDE (right-click on the file in your IDE window and rename).
 4. Open the .env file in your IDE and fill in the variables to your postgres set up. If you used the exact same names as I did in our postgres instructions, you shouldn't have to change anything. But I know that some postgres installations default to using your computer's username as the database username, so if that's the case for you then fill that out.
-5. Restart the Django server. It should print something like this (note the first line):
+5. Restart the Django server (`pipenv run python3 manage.py runserver`). It should print something like this (note the first line):
 ```
 Loading .env environment variables…
 Watching for file changes with StatReloader
