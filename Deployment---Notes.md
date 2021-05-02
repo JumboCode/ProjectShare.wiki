@@ -30,6 +30,9 @@ Note that onwards, you'll have to use `heroku-frontend` as the remote when pushi
 ```
   heroku addons:add heroku-postgresql:hobby-dev --remote heroku-backend
 ```
+
+***
+
 ### Configuring Django
 3.1 Install `django-heroku`, `gunicorn`, `dj-database-url`:
 ```
@@ -59,5 +62,5 @@ DATABASES = {'default': dj_database_url.config()}
 4. Sync up databases, by first dumping the contents of the locally running Postgres instance. Then, import it into heroku. To import it into Heroku, upload the dumped database file to somewhere public. (If using dropbox, copy the public link of the file then replace the `www` in the URL with `dl`). 
 ```
 pg_dump -Fc --no-acl --no-owner -h localhost -U <DB_USERNAME> <DB_NAME> > mydb.dump
-heroku pg:backups:restore <LINK_TO_DUMPED_DB>  DATABASE_URL --remote heroku-backend --confirm tufts-project-share-backend
+heroku pg:backups:restore <LINK_TO_DUMPED_DB>  DATABASE_URL --remote heroku-backend 
 ```
