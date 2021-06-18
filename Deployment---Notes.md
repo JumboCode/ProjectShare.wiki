@@ -64,3 +64,16 @@ DATABASES = {'default': dj_database_url.config()}
 pg_dump -Fc --no-acl --no-owner -h localhost -U <DB_USERNAME> <DB_NAME> > mydb.dump
 heroku pg:backups:restore <LINK_TO_DUMPED_DB>  DATABASE_URL --remote heroku-backend 
 ```
+
+### Update The Deployment
+1. Checkout to branch `deploy` and pull from master. 
+```
+git checkout deploy
+git pull origin master
+```
+2. Update both heroku dynos:
+```
+git subtree --prefix backend push heroku-backend master
+git subtree --prefix frontend push heroku-frontend master
+```
+3. Remember to update the database (step 4 above) as needed. 
